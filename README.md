@@ -65,6 +65,7 @@
 ## F
 | Name | Description                                                           | Target Platforms    | Functionalities|
 |------|-----------------------------------------------------------------------|---------------------|----------------|
+| [Fana Cumik](https://github.com/MasFana/FanaCumik-App) | Open-source manga and webtoon reader built with Compose Multiplatform, supporting paged RTL/LTR and long-strip webtoon reading with SQLite checkpoints. | `Android`<br>`Desktop`<br>`Web` | `Manga & Webtoon Reader`<br>`HD Strip Tiling`<br>`Paged RTL/LTR`<br>`SQLite Checkpoints`<br>`Compose Multiplatform UI` |
 
 ## G
 | Name | Description                                                           | Target Platforms    | Functionalities|
